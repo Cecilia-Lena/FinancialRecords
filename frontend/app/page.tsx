@@ -10,4 +10,6 @@ export default function Home() {
   );
 }
 
+// Main page refined
+
 
