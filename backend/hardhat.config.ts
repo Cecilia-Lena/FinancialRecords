@@ -96,4 +96,6 @@ const config: HardhatUserConfig = {
 
 export default config;
 
+// Hardhat configuration updated
+
 
