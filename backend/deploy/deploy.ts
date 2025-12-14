@@ -18,4 +18,6 @@ export default func;
 func.id = "deploy_financial_records"; // id required to prevent reexecution
 func.tags = ["FinancialRecords"];
 
+// Deployment script updated
+
 
