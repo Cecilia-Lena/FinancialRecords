@@ -78,3 +78,5 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
+# CI workflow optimized
+
